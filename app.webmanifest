@@ -1,0 +1,11 @@
+{
+  "name": "Violet Vault — Just Volleyball Presets",
+  "short_name": "Violet Vault",
+  "description": "A community preset archive for Just Volleyball.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101716",
+  "theme_color": "#101716",
+  "icons": [{ "src": "./skin-maker-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
